@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Box</title>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .main-div{
+            background-color: black;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+            
+        }
+
+        .box{
+            width: 25rem;
+            height: 25rem;
+            background-color: #00b4d8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+
+        h1{
+
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-div">
+        <div class="box">
+            <h1>Hello</h1>
+        </div>
+        <div class="box">
+            <h1>Hello</h1>
+        </div>
+        <div class="box">
+            <h1>Hello</h1>
+        </div>
+        <div class="box">
+            <h1>Hello</h1>
+        </div>
+        <div class="box">
+            <h1>Hello</h1>
+        </div>
+        <div class="box">
+            <h1>Hello</h1>
+        </div>
+    </div>
+    
+</body>
+</html>
